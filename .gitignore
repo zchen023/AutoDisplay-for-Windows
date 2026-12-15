@@ -1,0 +1,11 @@
+# Local device information and diagnostic output
+*.log
+*.log.*
+AutoDisplay-scales.xml
+*.clixml
+*-backup.ps1
+# Editor and OS noise
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
